@@ -268,7 +268,7 @@ For details, see the project LICENSE file or visit: <http://creativecommons.org/
 
 | Contact | Information |
 |---------|-------------|
-| Email | openarmrobot@gmail.com |
+| Email | wangxunyue1@163.com |
 | Phone / WeChat | +86-17746530375 |
 | Website | <https://openarmx.com/> |
 | Address | Huacheng Machinery Factory, No. 11 Xinye 8th Street, West Zone, Tianjin Economic-Technological Development Area |
